@@ -16,3 +16,17 @@ Silero TTS `v5_cis_base_nostress` (Silero Team, лицензия MIT — фай�
 | meta.json | 2600 | 0fc3dcbb8a329a4facb437a3a39b861029386bfe04e4aeb46e0db2842fee6887 |
 
 Исходная модель: https://github.com/snakers4/silero-models
+
+## vosk-ru-streaming-1 — 🎤 «Скажите, что нужно» (распознавание речи потоком)
+
+Vosk Small Russian Model, streaming version 0.54 (Zipformer2, Alpha Cephei, лицензия Apache 2.0 — файл
+`LICENSE-vosk-apache-2.0.txt`), файлы без изменений из https://huggingface.co/alphacep/vosk-model-small-streaming-ru
+(`am-onnx/encoder.int8.onnx`, `am-onnx/decoder.onnx`, `am-onnx/joiner.int8.onnx`, `lang/tokens.txt`). Работает через
+sherpa-onnx (k2-fsa, Apache 2.0). Файлы лежат в Releases, тег `vosk-ru-streaming-1`.
+
+| файл | байт | sha256 |
+|---|---|---|
+| encoder.int8.onnx | 26214060 | e0db705e94ec35d803b1df4f40cda23d064e1142977c80ab288430b109777a9d |
+| decoder.onnx | 2093080 | 89b3088a9e20e1ef7f2e85ce1a3478afe6a9c4ac57369cabcc4beb8e95328ea0 |
+| joiner.int8.onnx | 259417 | b55784b071ab7512eab4c7c44e4f5478284ef33c83562cc6a249b972515a31e5 |
+| tokens.txt | 6388 | 93bbbc0bae6b78c0bbb743d4aa9fded3bb5ff3aac5f0200e3a769a5a05e0fdf6 |
