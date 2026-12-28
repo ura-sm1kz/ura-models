@@ -1,0 +1,18 @@
+Supertonic 3 (сжатая int8) для приложения УРА / Supertonic 3 (int8) for the URA app
+
+Авторы модели / Model authors: Supertone Inc. — https://huggingface.co/Supertone/supertonic-3
+Лицензия модели / Model license: BigScience Open RAIL-M (файл LICENSE-model-OpenRAIL-M.txt / see the file).
+Лицензия кода / Code license: MIT, (c) 2025 Supertone Inc. (файл LICENSE-code-MIT.txt / see the file).
+
+Изменения / Changes (Open RAIL-M, 4.c):
+- *.int8.onnx: веса сжаты до int8 авторами sherpa-onnx (k2-fsa, https://github.com/k2-fsa/sherpa-onnx, архив
+  sherpa-onnx-supertonic-3-tts-int8-2026-05-11). These files were CHANGED: weights quantized to int8 by the sherpa-onnx project.
+- voice.bin, unicode_indexer.bin: голоса и таблица знаков переложены из json в двоичный вид там же.
+  Voice styles and the character table were converted from json to binary by the same project.
+- УРА файлы не меняла, только сложила в один архив. URA did not modify the files, only packed them into one archive.
+
+ЗАПРЕТЫ ОБЯЗАТЕЛЬНЫ ДЛЯ КАЖДОГО (Open RAIL-M, пункт 5 и Приложение A) / USE RESTRICTIONS APPLY TO EVERY USER
+(Open RAIL-M, paragraph 5 and Attachment A). Нельзя: нарушать закон; вредить детям; распространять заведомую ложь во вред;
+раскрывать личные данные во вред; публиковать без ясной пометки, что это сделано машиной; травить и порочить людей; выдавать себя
+за другого без его согласия; автоматически решать за людей их права; дискриминировать; пользоваться уязвимостью людей; давать
+медицинские советы; использовать для правосудия, полиции, миграционных решений.

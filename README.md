@@ -30,3 +30,19 @@ sherpa-onnx (k2-fsa, Apache 2.0). Файлы лежат в Releases, тег `vos
 | decoder.onnx | 2093080 | 89b3088a9e20e1ef7f2e85ce1a3478afe6a9c4ac57369cabcc4beb8e95328ea0 |
 | joiner.int8.onnx | 259417 | b55784b071ab7512eab4c7c44e4f5478284ef33c83562cc6a249b972515a31e5 |
 | tokens.txt | 6388 | 93bbbc0bae6b78c0bbb743d4aa9fded3bb5ff3aac5f0200e3a769a5a05e0fdf6 |
+
+## supertonic-3-int8-1 — новые голоса «Текст → Голос» (русский)
+
+Supertonic 3 (Supertone Inc.), сжатая до int8 авторами sherpa-onnx (k2-fsa). **Лицензия модели — BigScience Open RAIL-M**
+(файл `LICENSE-supertonic-OpenRAIL-M.txt`, лежит и внутри архива), кода — MIT (`LICENSE-supertonic-code-MIT.txt`). Что изменено — `NOTICE-supertonic.txt`.
+**Запреты лицензии (пункт 5 и Приложение A) обязательны для каждого, кто скачал модель:** нельзя обманывать во вред, травить людей, выдавать себя
+за другого без его согласия, давать медицинские советы, публиковать без пометки «сделано машиной» и другое — полный список в лицензии.
+*The model is subject to the use restrictions of Open RAIL-M, paragraph 5 and Attachment A.*
+
+Файл лежит в Releases, тег `supertonic-3-int8-1`.
+
+| файл | байт | sha256 |
+|---|---|---|
+| supertonic-3-int8.zip | 124028970 | f68d80ba9915b2ae40aa1eed852fa49db157fb190e372263503291f8c94da054 |
+
+Исходная модель: https://huggingface.co/Supertone/supertonic-3
