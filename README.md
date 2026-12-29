@@ -49,13 +49,19 @@ Supertonic 3 (Supertone Inc.), сжатая до int8 авторами sherpa-on
 
 ## nvidia-kk-ru-int8-1 — казахская и смешанная речь → текст
 
-NVIDIA STT Kk-Ru FastConformer Hybrid Large, ветка CTC (автор — NVIDIA), в ONNX и int8 — OpenVoiceOS. **Лицензия — CC BY 4.0**
-(файл `LICENSE-CC-BY-4.0.txt`). Авторы, что изменено и на чём обучена — `NOTICE-nvidia-kk-ru.txt`. Работает через sherpa-onnx
-(k2-fsa, Apache 2.0). Файлы лежат в Releases, тег `nvidia-kk-ru-int8-1`.
+- **Модель:** STT Kk-Ru FastConformer Hybrid Large. **Автор — NVIDIA:** https://huggingface.co/nvidia/stt_kk_ru_fastconformer_hybrid_large
+- **Перевод в ONNX — OpenVoiceOS:** https://huggingface.co/OpenVoiceOS/stt_kk_ru_fastconformer_hybrid_large_onnx
+- **Лицензия — CC BY 4.0:** https://creativecommons.org/licenses/by/4.0/ (полный текст — `LICENSE-CC-BY-4.0.txt`)
+- **Что изменено.** OpenVoiceOS: взята ветка CTC, модель переведена в ONNX, веса сжаты до int8. УРА: веса не менялись; в файл модели добавлены
+  описания (metadata), которые нужны sherpa-onnx, список знаков записан в виде `tokens.txt`.
+- NVIDIA и OpenVoiceOS приложение УРА не проверяли и не одобряли. На чём обучена — `NOTICE-nvidia-kk-ru.txt`.
+
+*Model by NVIDIA, ONNX export and int8 quantization by OpenVoiceOS, CC BY 4.0. Changes by URA: weights unchanged; metadata for sherpa-onnx added,
+vocabulary rewritten as tokens.txt. No endorsement implied.*
+
+Работает через sherpa-onnx (k2-fsa, Apache 2.0). Файлы лежат в Releases, тег `nvidia-kk-ru-int8-1`.
 
 | файл | байт | sha256 |
 |---|---|---|
 | nvidia-kk-ru.int8.onnx | 131741569 | 3cd7511f870338dbc36c12778c86ded52cb64f7e7fb72934721848a70a716fd4 |
 | nvidia-kk-ru.tokens.txt | 15366 | d296e1a77da9cfd3934dff6bd496b4e5f03850c18a9c528ada96fc749b2b3599 |
-
-Исходная модель: https://huggingface.co/nvidia/stt_kk_ru_fastconformer_hybrid_large
