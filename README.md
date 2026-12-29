@@ -46,3 +46,16 @@ Supertonic 3 (Supertone Inc.), сжатая до int8 авторами sherpa-on
 | supertonic-3-int8.zip | 124028970 | f68d80ba9915b2ae40aa1eed852fa49db157fb190e372263503291f8c94da054 |
 
 Исходная модель: https://huggingface.co/Supertone/supertonic-3
+
+## nvidia-kk-ru-int8-1 — казахская и смешанная речь → текст
+
+NVIDIA STT Kk-Ru FastConformer Hybrid Large, ветка CTC (автор — NVIDIA), в ONNX и int8 — OpenVoiceOS. **Лицензия — CC BY 4.0**
+(файл `LICENSE-CC-BY-4.0.txt`). Авторы, что изменено и на чём обучена — `NOTICE-nvidia-kk-ru.txt`. Работает через sherpa-onnx
+(k2-fsa, Apache 2.0). Файлы лежат в Releases, тег `nvidia-kk-ru-int8-1`.
+
+| файл | байт | sha256 |
+|---|---|---|
+| nvidia-kk-ru.int8.onnx | 131741569 | 3cd7511f870338dbc36c12778c86ded52cb64f7e7fb72934721848a70a716fd4 |
+| nvidia-kk-ru.tokens.txt | 15366 | d296e1a77da9cfd3934dff6bd496b4e5f03850c18a9c528ada96fc749b2b3599 |
+
+Исходная модель: https://huggingface.co/nvidia/stt_kk_ru_fastconformer_hybrid_large

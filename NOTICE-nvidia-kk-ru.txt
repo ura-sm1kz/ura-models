@@ -1,0 +1,19 @@
+NVIDIA STT Kk-Ru FastConformer Hybrid Large (CTC, int8) для приложения УРА / for the URA app
+
+Автор модели / Model author: NVIDIA — https://huggingface.co/nvidia/stt_kk_ru_fastconformer_hybrid_large
+Перевод в ONNX и сжатие до int8 / ONNX export and int8 quantization: OpenVoiceOS —
+https://huggingface.co/OpenVoiceOS/stt_kk_ru_fastconformer_hybrid_large_onnx
+Лицензия / License: Creative Commons Attribution 4.0 International (CC BY 4.0) —
+https://creativecommons.org/licenses/by/4.0/ (файл LICENSE-CC-BY-4.0.txt / see the file).
+
+Изменения / Changes:
+- OpenVoiceOS: взята ветка CTC, модель переведена в ONNX, веса сжаты до int8. CTC branch exported to ONNX, weights quantized to int8.
+- УРА: веса не менялись; в файл модели добавлены описания (metadata), которые нужны sherpa-onnx, список знаков записан в виде
+  tokens.txt. URA: weights unchanged; metadata required by sherpa-onnx added, vocabulary rewritten as tokens.txt.
+NVIDIA и OpenVoiceOS приложение УРА не проверяли и не одобряли. No endorsement by NVIDIA or OpenVoiceOS is implied.
+
+Модель обучена её авторами в том числе на / Trained by its authors on, among others:
+- Our product uses ISSAI Kazakh Speech Corpus 2 (https://doi.org/10.48342/m90y-aj02), which is available under a
+  Creative Commons Attribution 4.0 International License.
+- Kazakh Speech Dataset (KSD), Mozilla Common Voice, SberDevices Golos, Dusha, SOVA Dataset.
+Самих записей здесь нет. The datasets themselves are not included.
